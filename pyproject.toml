@@ -1,0 +1,15 @@
+[project]
+name = "ecgfe"
+version = "0.1.0"
+description = "Signal-processing front ends for deep ECG models (PTB-XL benchmark extension)"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "scikit-learn", "pandas", "pywavelets", "pyyaml", "torch"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+    "unit: fast unit tests",
+    "smoke: tiny synthetic end-to-end pass, under a minute",
+    "e2e: larger synthetic slice, every front end through screen + selection + robustness",
+]
