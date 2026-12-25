@@ -82,4 +82,3 @@ configs/  data/(gitignored)  src/  tests/  results/  paper/  notes/  REPRODUCE.m
 - VERIFY in the repo: window length (paper implies 500 steps at 100 Hz; a 2.5 s figure also appears), `ecg_env.yml` versions, experiment names, download size.
 - Guide: not decided.
 - Authorship: this is a new project built on a third-party benchmark. Agree order with any guide.
-- Selection odds for the program stay low whatever we do.
