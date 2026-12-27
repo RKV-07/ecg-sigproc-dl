@@ -1,0 +1,58 @@
+{
+  "upstream_repo": "helme/ecg_ptbxl_benchmarking",
+  "upstream_sha": "cdbf4e66d7e57d9b6a2657b6024716212b8d0afa",
+  "task": "all (71 classes), exp0, xresnet1d101",
+  "note": "tr_results.csv values are recorded but train arrays are not stored in the repo.",
+  "expected": {
+    "val": {
+      "point": {
+        "macro_auc": 0.9280807631416982,
+        "Fmax": 0.7644493782264965
+      },
+      "mean": {
+        "macro_auc": 0.9276849901640856,
+        "Fmax": 0.7643716326327603
+      },
+      "lower": {
+        "macro_auc": 0.9225217909417082,
+        "Fmax": 0.7569645367394104
+      },
+      "upper": {
+        "macro_auc": 0.9343466715662667,
+        "Fmax": 0.7717399087291775
+      }
+    },
+    "test": {
+      "point": {
+        "macro_auc": 0.9254358590055028
+      },
+      "mean": {
+        "macro_auc": 0.9248700603532448
+      },
+      "lower": {
+        "macro_auc": 0.9185230258692298
+      },
+      "upper": {
+        "macro_auc": 0.9314845724252189
+      }
+    },
+    "train": {
+      "point": {
+        "macro_auc": 0.9688116167508207,
+        "Fmax": 0.8239780124312659
+      },
+      "mean": {
+        "macro_auc": 0.9687119528587899,
+        "Fmax": 0.8241962805249604
+      },
+      "lower": {
+        "macro_auc": 0.9667593449202806,
+        "Fmax": 0.8214886872032838
+      },
+      "upper": {
+        "macro_auc": 0.9704797140232024,
+        "Fmax": 0.8269524494636573
+      }
+    }
+  }
+}
